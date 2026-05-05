@@ -3,3 +3,4 @@ Main branch change
 =======
 Feature branch change
 >>>>>>> feature-branch
+This is a new feature
